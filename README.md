@@ -25,8 +25,6 @@ A lightweight Python command-line application for tracking personal expenses in 
    ```bash
    python expenses.py
    ```
-   > **Note:** `expenses.py` currently opens `Monthly-Expenses-Tracker/expenses.db` (note the plural `Expenses`). Either run from a parent directory containing that folder path or update the `sqlite3.connect(...)` path in `expenses.py` to `expenses.db` when running from inside the repo.
-
 ## License
 
 MIT License — see [LICENSE](./LICENSE).
