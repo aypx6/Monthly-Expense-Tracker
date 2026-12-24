@@ -1,9 +1,11 @@
+from pathlib import Path
 import sqlite3
 from datetime import datetime
 import matplotlib.pyplot as plt
 
 # Connect to database
-con=sqlite3.connect("Monthly-Expenses-Tracker/expenses.db")
+DB_PATH = Path(__file__).resolve().parent / "expenses.db"
+con = sqlite3.connect(DB_PATH)
 cursor=con.cursor()
 
 # Create table
